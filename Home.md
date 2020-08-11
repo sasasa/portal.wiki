@@ -61,3 +61,7 @@ php artisan shop:load
 php artisan db:seed --class=UsersTableSeeder
 php artisan storage:link
 ```
+
+管理者ログインページ
+たどり着けないようにするため直接指定する必要がある。
+ * [管理者ログインページ](http://localhost/login_admin)
